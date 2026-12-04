@@ -20,3 +20,40 @@ jobs:
           BRANCH_NAME: main
           TIME_ZONE: Asia/Kolkata
           THEME: tokyonight
+
+  # Fails (and GitHub emails the owner) when an image on the profile is broken or its data looks wrong.
+  check-images:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check every image in README.md
+        run: |
+          set -u
+          fail=0
+          # Local cards: the file must exist and hold real data.
+          for f in $(grep -oE '\./profile-summary-card-output/[^)]+\.svg' README.md); do
+            if [ ! -s "$f" ]; then echo "::error::missing or empty card: $f"; fail=1; continue; fi
+            if grep -q "There are no" "$f"; then echo "::error::card has no data: $f"; fail=1; fi
+          done
+          card=profile-summary-card-output/tokyonight/0-profile-details.svg
+          if [ -s "$card" ]; then
+            n=$(grep -oE '[0-9,]+ Contributions' "$card" | head -1 | tr -dc '0-9')
+            if [ -z "$n" ] || [ "$n" -eq 0 ]; then echo "::error::profile card shows no contributions"; fail=1; else echo "contributions: $n"; fi
+          fi
+          # Remote images: must answer 200 with an image.
+          for u in $(grep -oE '!\[[^]]*\]\(https?://[^)]+\)' README.md | sed -E 's/.*\((.*)\)/\1/'); do
+            out=$(curl -s -L -m 30 -o body.tmp -w '%{http_code} %{content_type}' "$u")
+            code=${out%% *}; type=${out#* }
+            if [ "$code" != "200" ] || ! echo "$type" | grep -q '^image/'; then
+              echo "::error::broken image ($out): $u"; fail=1
+            elif grep -qiE 'something went wrong|could not|not found|unavailable|rate limit' body.tmp; then
+              echo "::error::image shows an error message: $u"; fail=1
+            else
+              echo "ok ($out): $u"
+            fi
+          done
+          exit $fail
