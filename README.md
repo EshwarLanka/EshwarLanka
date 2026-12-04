@@ -5,8 +5,10 @@
   <a href="https://www.linkedin.com/in/eshwar-lanka-12962962/"><img src="https://img.shields.io/badge/LinkedIn-Eshwar%20Lanka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
+<div align="center">
 <details>
-<summary><h2>(About me ▸ click to expand)</h2></summary>
+<summary><b>👤 About me ▸ click to expand</b></summary>
+<div align="left">
 <br/>
 
 I help teams ship reliable software through solid test strategy, automation, and reviewing code changes from a QA angle.
@@ -47,7 +49,9 @@ Leading QA for a point-of-sale and online-ordering platform: API and end-to-end 
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6DB33F?style=flat-square" alt="Agile / Scrum"/>
 
+</div>
 </details>
+</div>
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Eshwar's GitHub Profile"/>
