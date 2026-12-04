@@ -25,6 +25,4 @@ I help teams ship reliable software through solid test strategy, automation, and
 
 ![Eshwar's GitHub Profile](./profile-summary-card-output/tokyonight/0-profile-details.svg)
 
-![Eshwar's GitHub Stats](./profile-summary-card-output/tokyonight/3-stats.svg)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=EshwarLanka&theme=tokyonight)
