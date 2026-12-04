@@ -5,12 +5,23 @@
   <a href="https://www.linkedin.com/in/eshwar-lanka-12962962/"><img src="https://img.shields.io/badge/LinkedIn-Eshwar%20Lanka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Eshwar's GitHub Profile"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EshwarLanka&theme=tokyonight" alt="GitHub Streak"/>
+</p>
+
+<details>
+<summary><b>👤 About me</b> (click to expand)</summary>
+<br/>
+
 I help teams ship reliable software through solid test strategy, automation, and reviewing code changes from a QA angle.
 
-### 🔭 Currently
+#### 🔭 Currently
 Leading QA for a point-of-sale and online-ordering platform: API and end-to-end automation, PR reviews from a QA angle, and release sign-off.
 
-### 🚀 What I Do
+#### 🚀 What I Do
 - QA strategy, test planning and release sign-off
 - UI and API test automation
 - Regression, integration and end-to-end testing
@@ -18,7 +29,7 @@ Leading QA for a point-of-sale and online-ordering platform: API and end-to-end 
 - Defect triage and root cause analysis using logs and SQL
 - Leading and mentoring QA teams
 
-### 🛠️ Tech Stack
+#### 🛠️ Tech Stack
 
 **Automation**<br/>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
@@ -43,11 +54,4 @@ Leading QA for a point-of-sale and online-ordering platform: API and end-to-end 
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6DB33F?style=flat-square" alt="Agile / Scrum"/>
 
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Eshwar's GitHub Profile"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EshwarLanka&theme=tokyonight" alt="GitHub Streak"/>
-</p>
+</details>
