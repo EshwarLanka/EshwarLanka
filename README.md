@@ -1,9 +1,12 @@
-<details>
-<summary>
-  <h1>Hi, I'm Eshwar Lanka 👋 (About me ▸ click to expand)</h1>
-  <h3>Senior QA Lead · Quality Engineering · Test Automation</h3>
+<h1 align="center">Hi, I'm Eshwar Lanka 👋</h1>
+<h3 align="center">Senior QA Lead · Quality Engineering · Test Automation</h3>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/eshwar-lanka-12962962/"><img src="https://img.shields.io/badge/LinkedIn-Eshwar%20Lanka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</summary>
+</p>
+
+<details>
+<summary><h2>(About me ▸ click to expand)</h2></summary>
 <br/>
 
 I help teams ship reliable software through solid test strategy, automation, and reviewing code changes from a QA angle.
