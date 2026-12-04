@@ -1,19 +1,9 @@
-<h1 align="center">Hi, I'm Eshwar Lanka 👋</h1>
-<h3 align="center">Senior QA Lead · Quality Engineering · Test Automation</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/eshwar-lanka-12962962/"><img src="https://img.shields.io/badge/LinkedIn-Eshwar%20Lanka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Eshwar's GitHub Profile"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EshwarLanka&theme=tokyonight" alt="GitHub Streak"/>
-</p>
-
 <details>
-<summary><b>👤 About me</b> (click to expand)</summary>
+<summary>
+  <h1>Hi, I'm Eshwar Lanka 👋 (About me ▸ click to expand)</h1>
+  <h3>Senior QA Lead · Quality Engineering · Test Automation</h3>
+  <a href="https://www.linkedin.com/in/eshwar-lanka-12962962/"><img src="https://img.shields.io/badge/LinkedIn-Eshwar%20Lanka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</summary>
 <br/>
 
 I help teams ship reliable software through solid test strategy, automation, and reviewing code changes from a QA angle.
@@ -55,3 +45,10 @@ Leading QA for a point-of-sale and online-ordering platform: API and end-to-end 
 <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6DB33F?style=flat-square" alt="Agile / Scrum"/>
 
 </details>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Eshwar's GitHub Profile"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EshwarLanka&theme=tokyonight" alt="GitHub Streak"/>
+</p>
